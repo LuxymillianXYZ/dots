@@ -1,0 +1,19 @@
+# Background color: Deep weathered wood / shadows
+background-color=#2b2a26ff
+
+# Text color: Clean train white
+text-color=#f3f3f3ff
+
+# Border color: Deep sky blue
+border-color=#4c6e94ff
+
+# Border thickness
+border-size=2
+
+# Set corner radius to 0 for sharp corners (no rounding)
+border-radius=0
+
+# Font matching your configuration
+font=Maple Mono NF bold 12
+
+default-timeout=5000

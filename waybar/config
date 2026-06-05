@@ -1,0 +1,42 @@
+{
+  "layer": "bottom",
+  "position": "bottom",
+  "height": 32,
+  "spacing": 0,
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "modules-left": [
+    "river/tags",
+    "river/window"
+  ],
+  "modules-center": [],
+  "modules-right": [
+    "custom/riverst",
+    "tray",
+    "custom/power"
+  ],
+  "river/tags": {
+    "num-tags": 9
+  },
+  "river/window": {
+    "format": "{}",
+    "max-length": 30,
+    "tooltip": false
+  },
+  "custom/riverst": {
+    "exec": "bash ~/riverst.sh",
+    "format": "{}",
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 6
+  },
+  "custom/power": {
+    "format": " |  ",
+    "tooltip": false,
+    "on-click": "bash ~/powermenu.sh"
+  }
+}

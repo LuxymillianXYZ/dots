@@ -1,0 +1,71 @@
+/*
+  "Dawn Valley" palette — derived from the pixel-art wallpaper
+  ----------------------------------------------------------------
+  bg      #161d2e   deep night-blue (sky top / dark foreground)
+  border  #4e4673   dusky purple (the mountain range)
+  fg      #cdd5f4   pale periwinkle (light upper sky)
+  muted   #5b6489   slate blue (inactive)
+  cyan    #9ecdec   lake reflection
+  warm    #f3d6a4   horizon glow — gold/peach (the focal point)
+  pink    #e98aa0   sunset accent (urgent)
+*/
+
+window#waybar {
+    font-family: "Maple Mono NF", "Maple Mono Nerd Font", monospace;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #161d2e;
+    color: #cdd5f4;
+    border-bottom: 2px solid #4e4673;
+}
+/* Global widget spacing */
+.modules-left > widget,
+.modules-right > widget {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 0 6px;
+}
+/* River tag styling */
+#tags button {
+    font-family: "Maple Mono NF", "Maple Mono Nerd Font", monospace;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0 4px;
+    margin: 0 2px;
+    color: #5b6489;
+}
+#tags button.focused {
+    color: #f3d6a4;
+    border: none;
+    box-shadow: none;
+}
+#tags button.urgent {
+    color: #e98aa0;
+}
+#window {
+    color: #cdd5f4;
+    padding-left: 8px;
+}
+#custom-riverst {
+    color: #9ecdec;
+}
+/* Power button */
+#custom-power {
+    color: #e98aa0;           /* Sunset pink */
+    padding: 0 4px;
+}
+#custom-power:hover {
+    color: #f3d6a4;           /* Warm horizon glow on hover */
+}
+/* System tray */
+#tray {
+    padding: 0 4px;
+}
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    color: #e98aa0;           /* Sunset pink for attention icons */
+}

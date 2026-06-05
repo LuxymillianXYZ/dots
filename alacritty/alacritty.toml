@@ -1,0 +1,53 @@
+[scrolling]
+history = 3000
+
+[bell]
+duration = 0
+
+[window]
+opacity = 0.85
+
+[window.padding]
+x = 7
+y = 10
+
+[font]
+size = 11.0
+
+[font.normal]
+family = "Maple Mono NF"
+style = "Semibold"
+
+[cursor]
+style = { shape = "Beam" }
+
+[colors.primary]
+background = "#141125" # Deep, shadowed indigo from the foreground hills
+foreground = "#f5f3f7" # Crisp, pale lavender-white from the brightest clouds
+
+[colors.selection]
+background = "#312a4f" # Muted twilight purple
+text = "#f5f3f7"
+
+[colors.hints]
+start = { background = "#fbc5b3", foreground = "#141125" }
+
+[colors.normal]
+black = "#141125"   # Deep hill shadow
+red = "#b54d73"     # Rich sunset magenta/pink
+green = "#3f6a4d"   # Dark silhouetted foliage green
+yellow = "#e2a65d"  # Warm sunset gold
+blue = "#2062af"    # Deep sky blue (upper atmosphere)
+magenta = "#7b5294" # Purple mountain mist
+cyan = "#4ea7d3"    # Bright sky blue/water reflection
+white = "#d1ced6"   # Soft cloud silver
+
+[colors.bright]
+black = "#312a4f"   # Lighter twilight shadow
+red = "#e57fa4"     # Bright glowing pink clouds
+green = "#59926b"   # Vibrant grass accent
+yellow = "#fcd48a"  # Brilliant sunburst yellow
+blue = "#4a8fe2"    # Bright sky blue
+magenta = "#aa82c5" # Light lavender mist
+cyan = "#82caec"    # Clear pool / neon sky blue
+white = "#f5f3f7"   # Brilliant cloud white

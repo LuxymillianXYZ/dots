@@ -1,0 +1,58 @@
+/*
+  "Dawn Valley" palette — derived from the pixel-art wallpaper
+  ----------------------------------------------------------------
+  bg      #161d2e   deep night-blue (sky top / dark foreground)
+  border  #4e4673   dusky purple (the mountain range)
+  fg      #cdd5f4   pale periwinkle (light upper sky)
+  muted   #5b6489   slate blue (inactive)
+  cyan    #9ecdec   lake reflection
+  warm    #f3d6a4   horizon glow — gold/peach
+  pink    #e98aa0   sunset accent
+*/
+
+/* Global Window Styling */
+window {
+    font-family: "Maple Mono NF";
+    font-weight: bold;
+    font-size: 16px;
+    background-color: rgba(22, 29, 46, 0.85);  /* Deep night-blue with 85% opacity */
+    color: #cdd5f4;                             /* Pale periwinkle sky text */
+    border: 2px solid rgba(78, 70, 115, 0.85); /* Dusky mountain purple border */
+    border-radius: 0px;
+}
+/* Search Input Box */
+#input {
+    margin: 5px;
+    border: none;
+    border-radius: 0px;
+    color: #cdd5f4;                            /* Pale periwinkle for typed text */
+    background-color: rgba(22, 29, 46, 0.5);  /* Slightly lighter insert box */
+}
+/* Outer Box for the List */
+#outer-box {
+    margin: 5px;
+}
+/* Individual Rows */
+#entry {
+    padding: 2px;
+}
+/* Default state for unselected option text */
+#text {
+    color: #9ecdec;                            /* Lake-reflection cyan for standard text */
+}
+/* Default state for matching search query text */
+#entry:unselected label:matches {
+    color: #e98aa0;                            /* Sunset pink for unselected matches */
+}
+/* Selected row background */
+#entry:selected {
+    background-color: rgba(78, 70, 115, 0.85); /* Dusky mountain purple overlay */
+}
+/* Selected option text color */
+#entry:selected label {
+    color: #cdd5f4;                            /* Pale periwinkle for selected text */
+}
+/* Selected matching search query text */
+#entry:selected label:matches {
+    color: #f3d6a4;                            /* Warm horizon glow for contrast */
+}

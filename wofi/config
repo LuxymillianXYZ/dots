@@ -1,0 +1,14 @@
+# Window Layout
+mode=drun
+layer=overlay
+lines=10
+width=400
+always_parse_args=true
+show_icons=true
+
+# Prompt and Terminal
+prompt=❯   
+terminal=alacritty
+
+# Search Fields
+fields=name,generic,comment,categories,filename,keywords
